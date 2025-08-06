@@ -1,0 +1,63 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">363,614</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">tests.EntrataSummitRegistrationTest</td><td><a href="#m0">ValidateAfterClickonNextAdditionalPageisDisplayed</a></td><td rowspan="1">1754481977930</td><td rowspan="1">46898</td></tr><tr class="failedodd"><td rowspan="1">tests.EntrataTests</td><td><a href="#m1">after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot</a></td><td rowspan="1">1754482106082</td><td rowspan="1">49939</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">tests.EntrataSummitRegistrationTest</td><td><a href="#m2">ValidateUserIsAbleToRegister</a></td><td rowspan="1">1754481899352</td><td rowspan="1">50047</td></tr><tr class="passedodd"><td rowspan="2">tests.EntrataTests</td><td><a href="#m3">after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoOrNot</a></td><td rowspan="1">1754482184658</td><td rowspan="1">47136</td></tr><tr class="passedodd"><td><a href="#m4">validateAI_And_AutomationSuitePage_Navigation</a></td><td rowspan="1">1754482054323</td><td rowspan="1">22930</td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">tests.EntrataSummitRegistrationTest#ValidateAfterClickonNextAdditionalPageisDisplayed</h3><table class="result"><tr><th>Messages</th></tr><tr><td><div class="messages">ValidateAfterClickonNextAdditionalPageisDisplayed TestScript Failed: java.lang.AssertionError: Additional Information Page Title is not matched expected [true] but found [false]</div></td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Additional Information Page Title is not matched expected [true] but found [false]
+	at tests.EntrataSummitRegistrationTest.ValidateAfterClickonNextAdditionalPageisDisplayed(EntrataSummitRegistrationTest.java:225)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">tests.EntrataTests#after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot</h3><table class="result"><tr><th>Messages</th></tr><tr><td><div class="messages">after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot TestScript Failed: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" class="mktoButton">...</button> is not clickable at point (1016, 450). Other element would receive the click: <iframe name="" class="qlfd-not-mobile qlfd-full-height" id="q-messenger-frame" data-mirrored="true" allow="camera;microphone" title="Qualified Messenger" style="
+        height: 376px !important;
+        width: 412px !important;
+        color-scheme: normal;
+      " src="https://app.qualified.com/w/1/dkVzkXufbDnBmHQ8/messenger?uuid=89269dce-dfbb-476f-8072-87ebc9727529"></iframe>
+  (Session info: chrome=138.0.7204.170)
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [949d6108cce6094cac66c2f7b0eb261c, clickElement {id=f.6A2FF87C032A79AAD0D4D73075A075EF.d.5D5667EBE79EBB110B8504F966DF0B7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.170, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\TEJAS~1.GUL\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60869}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60869/devtoo..., se:cdpVersion: 138.0.7204.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (949d6108cce6094cac66c2f7b0eb261c)] -> xpath: //button[text()='Watch Demo']]
+Session ID: 949d6108cce6094cac66c2f7b0eb261c</div></td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button type=&quot;submit&quot; class=&quot;mktoButton&quot;&gt;...&lt;/button&gt; is not clickable at point (1016, 450). Other element would receive the click: &lt;iframe name=&quot;&quot; class=&quot;qlfd-not-mobile qlfd-full-height&quot; id=&quot;q-messenger-frame&quot; data-mirrored=&quot;true&quot; allow=&quot;camera;microphone&quot; title=&quot;Qualified Messenger&quot; style=&quot;
+        height: 376px !important;
+        width: 412px !important;
+        color-scheme: normal;
+      &quot; src=&quot;https://app.qualified.com/w/1/dkVzkXufbDnBmHQ8/messenger?uuid=89269dce-dfbb-476f-8072-87ebc9727529&quot;&gt;&lt;/iframe&gt;
+  (Session info: chrome=138.0.7204.170)
+Build info: version: &apos;4.31.0&apos;, revision: &apos;1ef9f18787*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.14&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [949d6108cce6094cac66c2f7b0eb261c, clickElement {id=f.6A2FF87C032A79AAD0D4D73075A075EF.d.5D5667EBE79EBB110B8504F966DF0B7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.170, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\TEJAS~1.GUL\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60869}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60869/devtoo..., se:cdpVersion: 138.0.7204.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (949d6108cce6094cac66c2f7b0eb261c)] -&gt; xpath: //button[text()=&apos;Watch Demo&apos;]]
+Session ID: 949d6108cce6094cac66c2f7b0eb261c
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy30.click(Unknown Source)
+	at tests.EntrataTests.after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot(EntrataTests.java:57)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 36 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">tests.EntrataSummitRegistrationTest#ValidateUserIsAbleToRegister</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">tests.EntrataTests#after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoOrNot</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">tests.EntrataTests#validateAI_And_AutomationSuitePage_Navigation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="2" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[ValidateAfterClickonNextAdditionalPageisDisplayed TestScript Failed: java.lang.AssertionError: Additional Information Page Title is not matched expected [true] but found [false]]]>
+    </line>
+    <line>
+      <![CDATA[after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot TestScript Failed: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" class="mktoButton">...</button> is not clickable at point (1016, 450). Other element would receive the click: <iframe name="" class="qlfd-not-mobile qlfd-full-height" id="q-messenger-frame" data-mirrored="true" allow="camera;microphone" title="Qualified Messenger" style="
+        height: 376px !important;
+        width: 412px !important;
+        color-scheme: normal;
+      " src="https://app.qualified.com/w/1/dkVzkXufbDnBmHQ8/messenger?uuid=89269dce-dfbb-476f-8072-87ebc9727529"></iframe>
+  (Session info: chrome=138.0.7204.170)
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [949d6108cce6094cac66c2f7b0eb261c, clickElement {id=f.6A2FF87C032A79AAD0D4D73075A075EF.d.5D5667EBE79EBB110B8504F966DF0B7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.170, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\TEJAS~1.GUL\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60869}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60869/devtoo..., se:cdpVersion: 138.0.7204.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (949d6108cce6094cac66c2f7b0eb261c)] -> xpath: //button[text()='Watch Demo']]
+Session ID: 949d6108cce6094cac66c2f7b0eb261c]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-06T17:34:28 IST" name="Suite" finished-at="2025-08-06T17:40:32 IST" duration-ms="363614">
+    <groups>
+    </groups>
+    <test started-at="2025-08-06T17:34:28 IST" name="Test" finished-at="2025-08-06T17:40:32 IST" duration-ms="363614">
+      <class name="tests.EntrataTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:37:05 IST" name="setUp" finished-at="2025-08-06T17:37:34 IST" duration-ms="28346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validateAI_And_AutomationSuitePage_Navigation()[pri:1, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:37:34 IST" name="validateAI_And_AutomationSuitePage_Navigation" finished-at="2025-08-06T17:37:57 IST" duration-ms="22930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateAI_And_AutomationSuitePage_Navigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:37:57 IST" name="tearDown" finished-at="2025-08-06T17:37:57 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:37:57 IST" name="setUp" finished-at="2025-08-06T17:38:26 IST" duration-ms="28269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot()[pri:2, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:38:26 IST" name="after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot" finished-at="2025-08-06T17:39:16 IST" duration-ms="49939" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <button type="submit" class="mktoButton">...</button> is not clickable at point (1016, 450). Other element would receive the click: <iframe name="" class="qlfd-not-mobile qlfd-full-height" id="q-messenger-frame" data-mirrored="true" allow="camera;microphone" title="Qualified Messenger" style="
+        height: 376px !important;
+        width: 412px !important;
+        color-scheme: normal;
+      " src="https://app.qualified.com/w/1/dkVzkXufbDnBmHQ8/messenger?uuid=89269dce-dfbb-476f-8072-87ebc9727529"></iframe>
+  (Session info: chrome=138.0.7204.170)
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [949d6108cce6094cac66c2f7b0eb261c, clickElement {id=f.6A2FF87C032A79AAD0D4D73075A075EF.d.5D5667EBE79EBB110B8504F966DF0B7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.170, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\TEJAS~1.GUL\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60869}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60869/devtoo..., se:cdpVersion: 138.0.7204.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (949d6108cce6094cac66c2f7b0eb261c)] -> xpath: //button[text()='Watch Demo']]
+Session ID: 949d6108cce6094cac66c2f7b0eb261c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" class="mktoButton">...</button> is not clickable at point (1016, 450). Other element would receive the click: <iframe name="" class="qlfd-not-mobile qlfd-full-height" id="q-messenger-frame" data-mirrored="true" allow="camera;microphone" title="Qualified Messenger" style="
+        height: 376px !important;
+        width: 412px !important;
+        color-scheme: normal;
+      " src="https://app.qualified.com/w/1/dkVzkXufbDnBmHQ8/messenger?uuid=89269dce-dfbb-476f-8072-87ebc9727529"></iframe>
+  (Session info: chrome=138.0.7204.170)
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [949d6108cce6094cac66c2f7b0eb261c, clickElement {id=f.6A2FF87C032A79AAD0D4D73075A075EF.d.5D5667EBE79EBB110B8504F966DF0B7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.170, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\TEJAS~1.GUL\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60869}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60869/devtoo..., se:cdpVersion: 138.0.7204.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (949d6108cce6094cac66c2f7b0eb261c)] -> xpath: //button[text()='Watch Demo']]
+Session ID: 949d6108cce6094cac66c2f7b0eb261c
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy30.click(Unknown Source)
+at tests.EntrataTests.after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot(EntrataTests.java:57)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+            <line>
+              <![CDATA[after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot TestScript Failed: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" class="mktoButton">...</button> is not clickable at point (1016, 450). Other element would receive the click: <iframe name="" class="qlfd-not-mobile qlfd-full-height" id="q-messenger-frame" data-mirrored="true" allow="camera;microphone" title="Qualified Messenger" style="
+        height: 376px !important;
+        width: 412px !important;
+        color-scheme: normal;
+      " src="https://app.qualified.com/w/1/dkVzkXufbDnBmHQ8/messenger?uuid=89269dce-dfbb-476f-8072-87ebc9727529"></iframe>
+  (Session info: chrome=138.0.7204.170)
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [949d6108cce6094cac66c2f7b0eb261c, clickElement {id=f.6A2FF87C032A79AAD0D4D73075A075EF.d.5D5667EBE79EBB110B8504F966DF0B7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.170, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\TEJAS~1.GUL\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60869}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60869/devtoo..., se:cdpVersion: 138.0.7204.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (949d6108cce6094cac66c2f7b0eb261c)] -> xpath: //button[text()='Watch Demo']]
+Session ID: 949d6108cce6094cac66c2f7b0eb261c]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoBy_Invalid_Mail_OrNot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:39:16 IST" name="tearDown" finished-at="2025-08-06T17:39:16 IST" duration-ms="565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:39:16 IST" name="setUp" finished-at="2025-08-06T17:39:44 IST" duration-ms="27869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoOrNot()[pri:3, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:39:44 IST" name="after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoOrNot" finished-at="2025-08-06T17:40:31 IST" duration-ms="47136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- after_AIAutomationSuitePage_NavigationUserIsAbleToBookDemoOrNot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EntrataTests@732f29af]" started-at="2025-08-06T17:40:31 IST" name="tearDown" finished-at="2025-08-06T17:40:32 IST" duration-ms="804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.EntrataTests -->
+      <class name="tests.EntrataSummitRegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EntrataSummitRegistrationTest@7586beff]" started-at="2025-08-06T17:34:29 IST" name="setUp" finished-at="2025-08-06T17:34:59 IST" duration-ms="29859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ValidateUserIsAbleToRegister()[pri:1, instance:tests.EntrataSummitRegistrationTest@7586beff]" started-at="2025-08-06T17:34:59 IST" name="ValidateUserIsAbleToRegister" finished-at="2025-08-06T17:35:49 IST" duration-ms="50047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateUserIsAbleToRegister -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EntrataSummitRegistrationTest@7586beff]" started-at="2025-08-06T17:35:49 IST" name="tearDown" finished-at="2025-08-06T17:35:50 IST" duration-ms="987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EntrataSummitRegistrationTest@7586beff]" started-at="2025-08-06T17:35:50 IST" name="setUp" finished-at="2025-08-06T17:36:17 IST" duration-ms="27480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ValidateAfterClickonNextAdditionalPageisDisplayed()[pri:2, instance:tests.EntrataSummitRegistrationTest@7586beff]" started-at="2025-08-06T17:36:17 IST" name="ValidateAfterClickonNextAdditionalPageisDisplayed" finished-at="2025-08-06T17:37:04 IST" duration-ms="46898" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Additional Information Page Title is not matched expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Additional Information Page Title is not matched expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.EntrataSummitRegistrationTest.ValidateAfterClickonNextAdditionalPageisDisplayed(EntrataSummitRegistrationTest.java:225)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[ValidateAfterClickonNextAdditionalPageisDisplayed TestScript Failed: java.lang.AssertionError: Additional Information Page Title is not matched expected [true] but found [false]]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ValidateAfterClickonNextAdditionalPageisDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EntrataSummitRegistrationTest@7586beff]" started-at="2025-08-06T17:37:05 IST" name="tearDown" finished-at="2025-08-06T17:37:05 IST" duration-ms="751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.EntrataSummitRegistrationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
